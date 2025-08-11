@@ -1,0 +1,170 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+ 
+}
+.container {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  justify-content: center;
+  width: 800px;
+
+}
+.container .SUVS {
+  background:hsl(184, 100%, 22%) ;
+  
+ 
+
+}
+.container .luxury , .SEDANS , .SUVS {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  text-align: left;
+  padding: 30px;
+  color: #fff;
+  height: 450px;
+}
+.container .SEDANS  {
+ background-color:hsl(31, 77%, 52%);
+ border-radius: 10px 0  0 10px;
+
+}
+.container .luxury{
+  background: hsl(179, 100%, 13%);
+  border-radius:  0 10px 10px 0 ;
+ 
+}
+.container .luxury , .SEDANS , .SUVS .description{
+ color: hsla(0, 0%, 100%, 0.75);
+}
+
+.container .luxury .logo {
+  margin-top: 12px;
+ 
+}
+.container .SEDANS .logo {
+  margin-top: 12px;
+ 
+}
+.container .SUVS .logo {
+  margin-top: 12px;
+ width: 10px;
+ 
+}
+.container .SUVS img{
+  width: 50px;
+}
+.container .SEDANS img{
+  width: 50px;
+}
+.container .luxury img{
+  width: 50px;
+}
+
+.container .luxury h2 , .SEDANS h2 , .SUVS h2{
+ color:  hsl(0, 0%, 95%);
+ margin-top: 20px;
+ margin-bottom: 20px;
+ 
+}
+.container .luxury .description , .SEDANS .description , .SUVS .description {
+  line-height: 1.7rem;
+  font-size: 15px;
+  letter-spacing: 2px;
+  
+  
+}
+.learn-more {
+  padding: 15px;
+  border-radius: 30px;
+  width: 160px;
+  border: none;
+  outline: none;
+  margin-top: 60px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+ color: white;
+}
+.learn-more:hover {
+   background: transparent;
+  
+  border: 2px solid white;
+}
+.SEDANS .learn-more:hover {
+  color: white;
+}
+.SUVS .learn-more:hover {
+  color: white;
+}
+.luxury .learn-more:hover {
+  color: white;
+}
+.SEDANS .learn-more {
+  color:hsl(31, 77%, 52%);
+}
+.SUVS .learn-more {
+color:  hsl(179, 100%, 13%);
+}
+.luxury .learn-more{
+  color: hsl(179, 100%, 13%);;
+}
+
+@media screen and (max-width:700px){
+  .container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 40px;
+    border-radius: 0;
+    
+  }
+  .container .SEDANS , .luxury , .SUVS{
+        font-size: 40px;
+  }
+ .container .luxury {
+   border-radius: 0  0  10px  10px ;
+ }
+ .container .SEDANS {
+  border-radius: 10px  10px 0  0 ;
+ }
+ .container .SEDANS  img {
+  width: 100px;
+ }
+ .container .luxury  img {
+  width: 100px;
+ }
+ .container .SUVS  img {
+  width: 100px;
+ }
+ .container .description {
+  font-size: 26px;
+ }
+ .container .luxury {
+  height: 500px;
+ }
+  .container .SEDANS {
+  height: 500px;
+ }
+  .container .SUVS {
+  height: 500px;
+ }
+ .learn-more  {
+  font-size: 20px;
+  padding: 20px;
+  margin-bottom:10px;
+  margin-top: 30px;
+  
+ }
+}
